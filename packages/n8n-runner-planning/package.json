@@ -1,0 +1,17 @@
+{
+  "name": "n8n-runner-planning",
+  "version": "0.1.0",
+  "description": "Planner validation and planner review flow for scaffold runners.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "type": "commonjs",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "n8n-runner-foundation": "file:../n8n-runner-foundation",
+    "n8n-runner-step": "file:../n8n-runner-step",
+    "n8n-runner-tools": "file:../n8n-runner-tools"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "n8n-runner-tools",
+  "version": "0.1.0",
+  "description": "Tool adapters, catalogs, and grounded tool semantics for scaffold runners.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "type": "commonjs",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "jimp": "1.6.0",
+    "n8n-runner-foundation": "file:../n8n-runner-foundation"
+  }
+}

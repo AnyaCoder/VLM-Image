@@ -1,0 +1,25 @@
+FROM swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/n8nio/runners:2.16.0
+
+USER root
+ENV COREPACK_DEFAULT_TO_LATEST=0
+
+RUN corepack enable \
+ && corepack prepare pnpm@10 --activate
+
+COPY packages/n8n-runner-foundation /opt/n8n-packages/n8n-runner-foundation
+COPY packages/n8n-runner-tools /opt/n8n-packages/n8n-runner-tools
+COPY packages/n8n-runner-step /opt/n8n-packages/n8n-runner-step
+COPY packages/n8n-runner-planning /opt/n8n-packages/n8n-runner-planning
+COPY packages/n8n-runner-runtime /opt/n8n-packages/n8n-runner-runtime
+
+RUN cd /opt/runners/task-runner-javascript \
+ && pnpm add \
+    jimp@1.6.0 \
+    /opt/n8n-packages/n8n-runner-foundation \
+    /opt/n8n-packages/n8n-runner-tools \
+    /opt/n8n-packages/n8n-runner-step \
+    /opt/n8n-packages/n8n-runner-planning \
+    /opt/n8n-packages/n8n-runner-runtime
+
+COPY n8n-task-runners.json /etc/n8n-task-runners.json
+USER runner

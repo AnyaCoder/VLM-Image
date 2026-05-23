@@ -1,0 +1,8 @@
+{
+  "arithmetic": {
+    "chatInput": "计算 33 * 45 + 39 * 87 + 52"
+  },
+  "blocked": {
+    "chatInput": "计算 Step 1 的结果 + 2"
+  }
+}

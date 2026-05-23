@@ -1,0 +1,51 @@
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+id_rsa*
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# n8n local/runtime data
+.n8n/
+n8n_data/
+*.log
+prompts/scaffold-agent-runner/workflow.export.json
+
+# Large local datasets and external worktrees
+DeepScan/
+DeepScan_worktrees/
+dataset.zip
+*.zip
+
+# Generated image/data artifacts
+Qwen-Image/datasets/
+Qwen-Image/outputs/
+
+# Embedding server runtime caches
+embedding_server/__pycache__/

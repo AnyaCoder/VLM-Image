@@ -1,0 +1,16 @@
+{
+  "name": "n8n-runner-step",
+  "version": "0.1.0",
+  "description": "Step selection, action grounding, and tool recall for scaffold runners.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "type": "commonjs",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "n8n-runner-foundation": "file:../n8n-runner-foundation",
+    "n8n-runner-tools": "file:../n8n-runner-tools"
+  }
+}

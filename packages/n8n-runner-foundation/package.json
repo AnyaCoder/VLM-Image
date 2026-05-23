@@ -1,0 +1,12 @@
+{
+  "name": "n8n-runner-foundation",
+  "version": "0.1.0",
+  "description": "Shared scaffold state, proposal, and utility primitives for n8n task runners.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "type": "commonjs",
+  "license": "UNLICENSED",
+  "private": true
+}
